@@ -72,22 +72,22 @@ Acesse `http://localhost:5173` no navegador.
 ## Capturas de tela
 
 ### Vitrine principal de produtos:
-![Vitrine principal de produtos](docs/captura 1.png)
+![Vitrine principal de produtos](docs/captura1.png)
 
 ### Adicionando um novo produto:
-![Adicionando um novo produto](docs/captura 6.png)
+![Adicionando um novo produto](docs/captura6.png)
 
 ### Buscando produto pelo nome:
-![Buscando produto pelo nome](docs/captura 5.png)
+![Buscando produto pelo nome](docs/captura5.png)
 
 ### Filtrando produtos por categoria:
-![Filtrando produtos por categoria](docs/captura 4.png)
+![Filtrando produtos por categoria](docs/captura4.png)
 
 ### Confirmação para excluir produto:
-![Confirmação para excluir produto](docs/captura 3.png)
+![Confirmação para excluir produto](docs/captura3.png)
 
 ### Editando um produto:
-![Editando um produto](docs/captura 2.png)
+![Editando um produto](docs/captura2.png)
 
 ## Organização das pastas
 
