@@ -25,7 +25,6 @@ Em outro terminal, acesse a pasta `vasscommerce-web`, instale as dependências e
 
 ```bash
 cd vasscommerce-web
-cd vasscommerce-web
 npm install
 npm run dev
 ```
